@@ -1,69 +1,80 @@
-> [!WARNING]
-> **FreeDictate is no longer developed.** Development halted on 2026-11-04: the [AI Voice Typing](https://windhawk.net/mods/ai-voice-typing) mod for [Windhawk](https://windhawk.net) covers the same job and is where dictation work now happens. The releases below stay up and keep working.
-
 <div align="center">
-
-<img src="docs/images/dictation.png" alt="FreeDictate settings, Dictation page" width="720">
 
 # FreeDictate
 
 **Unlimited local speech-to-text dictation for Windows 11.**
 
-Hold a shortcut, speak, and let go. The text lands at your cursor. No account, no cloud, no weekly limit.
+<h6>
+  <a href="#install">Install</a>
+  ·
+  <a href="#features">Features</a>
+  ·
+  <a href="https://discord.gg/PETWgTfS9x">Discord</a>
+  ·
+  <a href="https://github.com/DavidHiFi/freedictate/releases">Releases</a>
+</h6>
 
-<a href="https://github.com/DavidHiFi/freedictate/releases/latest">
-<img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20DOWNLOAD%20LATEST%20RELEASE-2EA043?style=for-the-badge&labelColor=161B22" alt="Download the latest release" height="42">
-</a>
-<a href="https://discord.gg/PETWgTfS9x">
-<img src="https://img.shields.io/badge/JOIN%20THE%20DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=161B22" alt="Join the Discord server" height="42">
-</a>
+<img src="https://raw.githubusercontent.com/DavidHiFi/.github/main/assets/mocha-bar.svg" width="100%" height="6" alt="">
 
 <br><br>
 
-<img src="https://img.shields.io/github/v/release/DavidHiFi/freedictate?style=flat-square&label=version&color=8957E5&labelColor=161B22" alt="Latest version">
-<img src="https://img.shields.io/github/downloads/DavidHiFi/freedictate/total?style=flat-square&label=downloads&color=1F6FEB&labelColor=161B22" alt="Total downloads">
-<img src="https://img.shields.io/badge/platform-Windows-DB6D28?style=flat-square&labelColor=161B22" alt="Platform: Windows">
-<a href="https://github.com/DavidHiFi/freedictate/releases/latest"><img src="https://img.shields.io/badge/scanned-VirusTotal%20%2B%20SHA--256-394EFF?style=flat-square&logo=virustotal&logoColor=white&labelColor=161B22" alt="Every release file is scanned on VirusTotal and listed with its SHA-256 checksum"></a>
+<a href="https://github.com/DavidHiFi/freedictate/stargazers"><img src="https://img.shields.io/github/stars/DavidHiFi/freedictate?style=for-the-badge&label=stars&colorA=313244&colorB=b4befe&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48cGF0aCBkPSJNMjM1LjI0LDg0LjM4bC0yOC4wNiwyMy42OCw4LjU2LDM1LjM5YTEzLjM0LDEzLjM0LDAsMCwxLTUuMDksMTMuOTEsMTMuNTQwLDEzLjU0MCwwLDAsMS0xNSwuNjlMMTY0LDEzOWwtMzEuNjUsMTkuMDZhMTMuNTEsMTMuNTEsMCwwLDEtMTUtLjY5LDEzLjMyLDEzLjMyMCwwLDAsMS01LjEtMTMuOTFsOC41Ni0zNS4zOUw5Mi43Niw4NC4zOGExMy4zOSwxMy4zOSwwLDAsMSw3LjY2LTIzLjU4bDM2Ljk0LTIuOTIwLDE0LjIxLTMzLjY2YTEzLjUxLDEzLjUxLDAsMCwxLDI0Ljg2LDBsMTQuMjEsMzMuNjYsMzYuOTQsMi45MmExMy4zOSwxMy4zOSwwLDAsMSw3LjY2LDIzLjU4Wk04OC4xMSwxMTEuODlhOCw4LDAsMCwwLTExLjMyLDBMMTguMzQsMTcwLjM0YTgsOCwwLDAsMCwxMS4zMiwxMS4zMmw1OC40NS01OC40NUE4LDgsMCwwLDAsODguMTEsMTExLjg5Wm0tLjUsNjEuMTlMMzQuMzQsMjI2LjM0YTgsOCwwLDAsMCwxMS4zMiwxMS4zMmw1My4yNi01My4yN2E4LDgsMCwwLDAtMTEuMzEtMTEuMzFabTczLTEtNTQuMjksNTQuMjhhOCw4LDAsMCwwLDExLjMyLDExLjMyMGw1NC4yOC01NC4yOGE4LDgsMCwwLDAtMTEuMzEtMTEuMzJaIiBzdHlsZT0iZmlsbDojQ0RENkY0OyIvPjwvc3ZnPg==" alt="GitHub stars"></a>
+<a href="https://github.com/DavidHiFi/freedictate/releases/latest"><img src="https://img.shields.io/github/v/release/DavidHiFi/freedictate?style=for-the-badge&label=release&colorA=313244&colorB=a6e3a1&logo=github&logoColor=cdd6f4" alt="Latest release"></a>
+<a href="https://github.com/DavidHiFi/freedictate/releases"><img src="https://img.shields.io/github/downloads/DavidHiFi/freedictate/total?style=for-the-badge&label=downloads&colorA=313244&colorB=89b4fa&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48cGF0aCBkPSJNMjI0LDE0NHY2NGE4LDgsMCwwLDEtOCw4SDQwYTgsOCwwLDAsMS04LThWMTQ0YTgsOCwwLDAsMSwxNiwwdjU2SDIwOFYxNDRhOCw4LDAsMCwxLDE2LDBabS0xMDEuNjYsNS42NmE4LDgsMCwwLDAsMTEuMzIsMGw0MC00MGE4LDgsMCwwLDAtMTEuMzItMTEuMzJMMTM2LDEyNC42OVYzMmE4LDgsMCwwLDAtMTYsMHY5Mi42OUw5My42Niw5OC4zNGE4LDgsMCwwLDAtMTEuMzIsMTEuMzJaIiBzdHlsZT0iZmlsbDojQ0RENkY0OyIvPjwvc3ZnPg==" alt="Total downloads"></a>
+<br>
+<a href="https://discord.gg/PETWgTfS9x"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FPETWgTfS9x%3Fwith_counts%3Dtrue&query=%24.approximate_presence_count&suffix=%20online&label=chat&style=for-the-badge&colorA=313244&color=cba6f7&logo=discord&logoColor=cdd6f4" alt="People online in the Discord server"></a>
+<img src="https://img.shields.io/badge/platform-Windows%2011-fab387?style=for-the-badge&colorA=313244&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0NERDZGNCIgZD0iTTMgM2g4LjV2OC41SDN6TTEyLjUgM0gyMXY4LjVoLTguNXpNMyAxMi41aDguNVYyMUgzek0xMi41IDEyLjVIMjFWMjFoLTguNXoiLz48L3N2Zz4=" alt="Platform: Windows 11">
+<a href="https://github.com/DavidHiFi/freedictate/releases/latest"><img src="https://img.shields.io/badge/scanned-VirusTotal-94e2d5?style=for-the-badge&colorA=313244&logo=virustotal&logoColor=cdd6f4" alt="Every release file is scanned on VirusTotal and listed with its SHA-256 checksum"></a>
+
+<br><br>
+
+<p>Hold a shortcut, speak, and let go: the text lands at your cursor. It runs on your own PC with no account, no cloud and no weekly limit.</p>
+
+<a href="https://github.com/DavidHiFi/freedictate/releases/latest"><img src="https://img.shields.io/badge/download-latest%20release-a6e3a1?style=for-the-badge&colorA=313244&logo=github&logoColor=cdd6f4" alt="Download the latest release" height="40"></a>
+<a href="https://discord.gg/PETWgTfS9x"><img src="https://img.shields.io/badge/join%20the%20discord-Davey%20Jones'%20Locker-b4befe?style=for-the-badge&colorA=313244&logo=discord&logoColor=cdd6f4" alt="Join the Discord server" height="40"></a>
+
+<br><br>
+
+<img src="docs/images/dictation.png" alt="FreeDictate settings, Dictation page" width="100%">
 
 </div>
 
-<p align="center">
-  <img src="docs/images/models.png" alt="Speech model page" width="360">
-  &nbsp;
-  <img src="docs/images/look.png" alt="Appearance page" width="360">
-</p>
+## Install
 
-## Installation
+Every release ships the installer, a portable zip and `SHA256SUMS`:
 
-Grab the newest release from the button above or from [releases/latest](https://github.com/DavidHiFi/freedictate/releases/latest). Every release ships three files:
-
-| File | What it is |
-| --- | --- |
-| `FreeDictate-<version>-Setup.exe` | The installer. Per-user by default, no admin prompt. |
-| `FreeDictate-<version>-Portable.zip` | Portable build. Extract anywhere and run `FreeDictate.exe`. |
-| `SHA256SUMS` | SHA-256 checksums for the files above. |
-
-1. Download `FreeDictate-<version>-Setup.exe` (or the Portable zip). Both are frozen executables that bundle everything, the Visual C++ runtime included: no Python, no dependencies, nothing else to install.
-2. Run the Setup exe. It installs to your profile by default (no admin needed; you can pick *all users* on the first page), offers a startup shortcut and an optional desktop icon, and adds an entry to *Apps › Installed apps* for clean removal.
+1. Download `FreeDictate-<version>-Setup.exe` from the latest release, or the portable zip.
+2. Run the Setup exe. It installs to your profile by default, so there is no admin prompt.
 3. On the first launch, pick a voice model in Settings. It downloads once, then dictation is fully offline.
+4. Update later from Settings > General > Check for updates. It checks the new file against `SHA256SUMS` before it installs.
 
-The builds run on 64-bit Windows 10 1809 or later; the window materials need Windows 11 22H2. GPU acceleration is optional: on a PC with an NVIDIA card, Settings → *Speech model* downloads NVIDIA's libraries in one click (only the NVIDIA driver is needed).
+The builds run on 64-bit Windows 10 1809 or later, and the window materials need Windows 11 22H2. On a PC with an NVIDIA card, Settings > Speech model downloads NVIDIA's libraries in one click.
 
-Updating is built in: Settings → *General* → *Check for updates*. FreeDictate downloads the new build from GitHub Releases, verifies it against `SHA256SUMS`, and restarts itself. An update whose release has no checksum for it is refused, not installed.
+<details>
+<summary><b>Portable build</b></summary>
 
-The portable setup is its own section: [Portable](#portable).
+<br>
 
-## How it works
+Extract the zip anywhere, a USB stick works, and run `FreeDictate.exe`. A `portable.txt` marker next to the exe keeps settings, history and models in a `data\` folder beside it, so nothing goes to the registry or AppData. The portable build updates itself the same way.
 
-1. Click any text field.
-2. Hold **Ctrl+Win** (the default hotkey) and speak.
-3. Release. The transcript is pasted at your cursor.
+</details>
 
-The **stop key** (Esc by default, changeable in Settings) drops a take at any point: while you talk, or while it's being written out. In *toggle* mode a short press starts and a second press stops; in *both* mode a tap latches and holding pushes to talk. A small overlay near your cursor shows the input level and a timer while you speak.
+## Features
 
-## Portable
+- Hold Ctrl+Win, speak, let go: the text is pasted at your cursor.
+- The stop key drops a take, and an overlay shows the level and time.
+- Runs on your PC: no account, no cloud, no weekly limit.
+- Whisper from Tiny to Large v3, or NVIDIA Parakeet, on CPU or GPU.
+- Filler and repeat removal, punctuation, spoken punctuation and your own find and replace.
+- An optional AI tidy-up, on your PC, off until you turn it on.
+- Searchable history, transcription of audio and video files, and a portable build.
+- Ten themes, window materials and a live mic test, all in one settings window.
 
-Extract the zip wherever you like, a USB stick works, and run `FreeDictate.exe`. A `portable.txt` marker next to the exe tells FreeDictate to keep everything (settings, history, downloaded models) in a `data\` folder beside it, so the whole folder moves with you and nothing is written to the registry or AppData. The portable build can update itself the same way, keeping your `data\` folder.
+> [!WARNING]
+> FreeDictate is no longer developed. Development stopped on 2026-11-04 because the AI Voice Typing mod for Windhawk covers the same job. The releases stay up and keep working.
+
+> [!NOTE]
+> If you also use Wispr Flow, quit it or rebind its push-to-talk key first. Both listen for the same hotkey, so running both pastes twice.
 
 <details>
 <summary><b>Settings, page by page</b></summary>
@@ -72,13 +83,13 @@ Extract the zip wherever you like, a USB stick works, and run `FreeDictate.exe`.
 
 Everything lives in one window with seven pages:
 
-- **Dictation**: hotkey and mode, microphone with a live level test, sounds (start, stop, and a tone when the text arrives) and volume, auto-stop on silence for press-to-start takes, vocabulary hints passed to the model, pause, keeping other apps off the mic while a take runs, and muting or turning down other apps' sound during a take.
-- **Speech model**: pick a model, from Whisper *Tiny* (75 MB, fastest) to *Large v3*, or NVIDIA's *Parakeet v3* for English and 2 more languages by CPU design. CPU or NVIDIA GPU. One list picks the model; a second deletes models you no longer use; *Verify model files* re-checks each byte against the manifest. A fallback model keeps dictation working while a new one downloads.
-- **Text and pasting**: filler removal, repeated-word removal ("the the" becomes "the"), capitalization, end punctuation, spoken punctuation and lists ("comma", "full stop", "question mark", "hyphen", "open bracket", "dot point", "new line", "new paragraph"; say "literal" first to type the word), an optional AI tidy-up, find-and-replace rules, "submit" ending a take with Enter, output method (paste / Shift+Insert / type / clipboard only) and clipboard restore.
-- **Appearance**. Ten themes plus *Match Windows*, the Windows accent colour, any installed font, and the window material: **Mica Alt, Mica, Acrylic, Blur** or solid, with a tint slider. Every slider has a value box you can type a number into. Backdrops need Windows 11 22H2 and transparency turned on; otherwise you get the solid look automatically. The title bar can be FreeDictate's own or the standard Windows one; with the Windows title bar the material runs under it and the tint covers the body.
-- **History**: searchable dictation history in SQLite on your PC, retention in days, clear or export. When the AI tidy-up changed a take, you can copy what you originally said. Transcribe audio and video files here too.
-- **General**. Start at login (normal or elevated), update settings, prerelease channel, export/import settings.
-- **About**. Version, licences, links.
+- **Dictation**: hotkey and mode, microphone with a live level test, sounds and volume, auto-stop on silence, vocabulary hints, pause, keeping other apps off the mic, and muting other apps during a take.
+- **Speech model**: pick a model, CPU or NVIDIA GPU, delete models you no longer use, verify the files, and keep a fallback model while a new one downloads.
+- **Text and pasting**: filler removal, repeated words, capitalization, end punctuation, spoken punctuation and lists, an optional AI tidy-up, find and replace rules, "submit" ending a take with Enter, and the output method.
+- **Appearance**: ten themes plus Match Windows, the accent colour, any installed font, and Mica Alt, Mica, Acrylic, Blur or solid, with a tint slider.
+- **History**: searchable history in SQLite on your PC, retention in days, clear or export, and file transcription. You can copy what you originally said when the tidy-up changed a take.
+- **General**: start at login, update settings, prerelease channel, and export or import settings.
+- **About**: version, licences and links.
 
 </details>
 
@@ -100,8 +111,6 @@ Everything lives in one window with seven pages:
 | Large v3 | 3.1 GB | The most accurate Whisper model, any language; best with a GPU |
 | multilingual variants | varies | 30+ languages via *Detect automatically* |
 
-With an NVIDIA GPU, Settings offers a one-click CUDA support download. Without it, everything runs on CPU.
-
 Accuracy, measured on 30 LibriSpeech clips and 21 accented clips (Scottish, Irish, southern British, Indian English) from EdAcc, as word error rate (lower is better):
 
 | Model | Clean speech | Accented speech |
@@ -117,22 +126,18 @@ Accuracy, measured on 30 LibriSpeech clips and 21 accented clips (Scottish, Iris
 
 <br>
 
-Optional, under *Text and pasting*. A small writing model on your PC removes stumbles, false starts and repeats, and punctuates run-on takes, keeping your words and their order. If the answer drops much of what you said, changes a number, or reads like a reply rather than your words, FreeDictate pastes the plain transcript instead.
+Under *Text and pasting*. A small writing model on your PC removes stumbles, false starts and repeats, and punctuates run-on takes, keeping your words and their order. If the answer drops much of what you said, changes a number, or reads like a reply, FreeDictate pastes the plain transcript instead.
 
-FreeDictate runs the model itself with [llama.cpp](https://github.com/ggml-org/llama.cpp) (MIT licence). Settings downloads the engine (32 MB, checked against a pinned SHA-256) together with one of two models: *Light* (1.1 GB, for graphics cards under 6 GB) or *Standard* (2.5 GB, about a second per take on a recent card). It needs a graphics card from any maker; on the processor alone a clean-up takes about 11 seconds, so the setting says so and stays off. The writing model loads only for takes that need it and leaves graphics memory after a few minutes without one (5 by default, adjustable under *Speech model › Memory*).
+It runs with [llama.cpp](https://github.com/ggml-org/llama.cpp) (MIT licence). Settings downloads the engine (32 MB, checked against a pinned SHA-256) and a model: *Light* (1.1 GB, for cards under 6 GB) or *Standard* (2.5 GB, about a second per take on a recent card). It needs a graphics card from any maker; on the processor alone a clean-up takes about 11 seconds, so the setting says so and stays off. The model leaves graphics memory after a few minutes without a take.
 
 </details>
 
 ## Privacy
 
-Recording, transcription, history and settings stay on your PC. The AI tidy-up runs on your own PC. The only network traffic is the model downloads you choose and the optional update check against the GitHub Releases API, both visible and switchable in Settings. No telemetry, no accounts.
-
-## If you also use Wispr Flow
-
-Quit Wispr Flow or rebind its push-to-talk key before starting FreeDictate. Both listen for the same hotkey, so running both pastes twice.
+Recording, transcription, history and settings stay on your PC, and the tidy-up runs there too. The only network traffic is the model downloads you choose and the optional update check, both switchable in Settings. No telemetry, no accounts.
 
 <details>
-<summary><b>Building from source</b></summary>
+<summary><b>Build from source</b></summary>
 
 <br>
 
@@ -140,17 +145,15 @@ Quit Wispr Flow or rebind its push-to-talk key before starting FreeDictate. Both
 pwsh -File scripts\build.ps1
 ```
 
-runs the test suite, freezes the app with PyInstaller, self-tests the frozen exe, compiles the Inno Setup installer, and zips the portable build into `dist\`. Pass `-SkipInstaller`, `-SkipTests` or `-Python <path>` as needed; see the header of `scripts\build.ps1`. Source layout: `src\freedictate` (core), `src\freedictate\ui` (settings window and overlay), `tests\`, `packaging\`.
+runs the tests, freezes the app with PyInstaller, self-tests the frozen exe, compiles the Inno Setup installer and zips the portable build into `dist\`. Pass `-SkipInstaller`, `-SkipTests` or `-Python <path>` as needed; see the header of `scripts\build.ps1`. Source layout: `src\freedictate` (core), `src\freedictate\ui` (settings window and overlay), `tests\`, `packaging\`.
 
 </details>
 
 ## Contributing
 
-Bug reports with a log file from *General › Your data*, feature ideas and pull requests are all welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks and what to include.
+Bug reports with a log from *General > Your data*, feature ideas and pull requests are all welcome.
 
-<a href="CONTRIBUTING.md">
-<img src="https://img.shields.io/badge/%F0%9F%A4%9D%20HOW%20TO%20CONTRIBUTE-8957E5?style=for-the-badge&labelColor=161B22" alt="How to contribute" height="36">
-</a>
+<a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/how%20to%20contribute-f5c2e7?style=for-the-badge&colorA=313244&logo=github&logoColor=cdd6f4" alt="How to contribute" height="32"></a>
 
 ## Star history
 
@@ -178,7 +181,6 @@ Thank you to everyone using FreeDictate, reporting bugs and sending fixes.
 
 <sub>GitHub's contributor list also shows openhands-agent. Our machines had the wrong git name set from late October to November 26, 2026, so some commits by the agents above carry that name. OpenHands did not work on this project.</sub>
 <!-- contributors:end -->
-- FreeDictate is open source under the [MIT licence](LICENSE).
 
 | Who | What |
 | --- | --- |
@@ -201,11 +203,14 @@ Built on [Python](https://www.python.org/), with [PyInstaller](https://pyinstall
 
 ## Disclaimers
 
-Most of this project's code was developed with AI coding agents, mainly Claude Code. No single AI agent made the project, and every change was tested before it shipped in a release.
-
-The optional AI tidy-up is a feature that runs on your own PC. It is off until you turn it on.
+Most of the code was written with AI coding agents (Claude Code and Halo Sparks), with me steering and testing every change before it shipped in a release. FreeDictate is open source under the [MIT licence](LICENSE), and the optional AI tidy-up runs on your own PC, off until you turn it on.
 
 <div align="center">
+
 <br>
-<sub>Not affiliated with OpenAI, NVIDIA or Wispr. Requires 64-bit Windows 10 1809 or later; the window materials need Windows 11 22H2.</sub>
+
+<img src="https://raw.githubusercontent.com/DavidHiFi/.github/main/assets/mocha-bar.svg" width="100%" height="6" alt="">
+
+<sub>Made by <a href="https://github.com/DavidHiFi">DavidHiFi</a> · <a href="LICENSE">MIT</a> · Not affiliated with OpenAI, NVIDIA or Wispr. Needs 64-bit Windows 10 1809 or later; the window materials need Windows 11 22H2.</sub>
+
 </div>
