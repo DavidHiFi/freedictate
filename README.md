@@ -1,3 +1,6 @@
+> [!WARNING]
+> FreeDictate is no longer developed. Development stopped on 2026-11-04 because the AI Voice Typing mod for Windhawk covers the same job. The releases stay up and keep working.
+
 <div align="center">
 
 # FreeDictate
@@ -69,9 +72,6 @@ Extract the zip anywhere, a USB stick works, and run `FreeDictate.exe`. A `porta
 - An optional AI tidy-up, on your PC, off until you turn it on.
 - Searchable history, transcription of audio and video files, and a portable build.
 - Ten themes, window materials and a live mic test, all in one settings window.
-
-> [!WARNING]
-> FreeDictate is no longer developed. Development stopped on 2026-11-04 because the AI Voice Typing mod for Windhawk covers the same job. The releases stay up and keep working.
 
 > [!NOTE]
 > If you also use Wispr Flow, quit it or rebind its push-to-talk key first. Both listen for the same hotkey, so running both pastes twice.
