@@ -1,5 +1,6 @@
 > [!WARNING]
-> FreeDictate is no longer developed. Development stopped on 2026-11-04 because the AI Voice Typing mod for Windhawk covers the same job. The releases stay up and keep working.
+> FreeDictate is old and will not get updates or fixes, since development stopped on 2026-11-04.
+> Use [Seamless Dictate](https://github.com/DavidHiFi/seamless-workshop/tree/main/mods/local/seamless-dictate), a Windhawk mod in [Seamless Workshop](https://github.com/DavidHiFi/seamless-workshop), instead. The releases below stay up for people who already have them.
 
 <div align="center">
 
